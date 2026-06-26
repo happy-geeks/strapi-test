@@ -31,14 +31,15 @@
     "build/",
     "dist/",
     ".cache/",
-    ".tmp/",
-    ".strapi/",
+    "strapi/.tmp/",
+    "strapi/.strapi/",
 
     // Do not include admin files in the server compilation
     "src/admin/",
     // Do not include test files
     "**/*.test.*",
     // Do not include plugins in the server compilation
-    "src/plugins/**"
+    "src/plugins/**",
+    "next"
   ]
 }
